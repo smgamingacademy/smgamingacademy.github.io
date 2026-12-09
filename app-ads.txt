@@ -3,8 +3,8 @@ OWNERDOMAIN=smgamingacademy.github.io
 # Shared seller accounts are listed once across the sections below.
 
 #=== AdMob / Google
-google.com, pub-4048574986797565, DIRECT, f08c47fec0942fa0
 google.com, pub-7757175083132603, DIRECT, f08c47fec0942fa0
+google.com, pub-4048574986797565, DIRECT, f08c47fec0942fa0
 google.com, pub-9505506799234026, DIRECT, f08c47fec0942fa0
 # Google reseller accounts supplied by Unity Ads / ironSource
 google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
